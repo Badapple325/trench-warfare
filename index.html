@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trench Warfare Strategy Game</title>
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3/dist/phaser.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container" style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; z-index: 1; display: none;"></div>
+    <div id="sidebar" style="position: absolute; top: 20px; left: 20px; z-index: 10; background: rgba(34,34,34,0.92); color: #fff; padding: 10px 10px 6px 10px; border-radius: 8px; min-width: 160px;">
+        <button id="tp-frontline" style="width: 110px; height: 28px; font-size: 13px; margin-bottom: 6px; background: #222; color: #fff;">Teleport to Frontline</button>
+        <button id="tp-farmhouse" style="width: 110px; height: 28px; font-size: 13px; margin-bottom: 6px; background: #222; color: #fff;">Teleport to Farmhouse</button>
+        <button id="show-units" style="width: 110px; height: 28px; font-size: 13px; margin-bottom: 6px;">Units</button>
+        <button id="show-artillery" style="width: 110px; height: 28px; font-size: 13px; margin-bottom: 6px;">Artillery</button>
+        <button id="show-construction" style="width: 110px; height: 28px; font-size: 13px; margin-bottom: 6px;">Construction</button>
+        <button id="show-map" style="width: 110px; height: 28px; font-size: 13px; margin-bottom: 6px;">Map</button>
+        <div id="unit-menu"></div>
+        <div id="orders-menu" style="margin-top: 16px;"></div>
+    </div>
+    <!-- Help/Tutorial button is now only shown on the menu screen by JS -->
+    <div id="resource-bar" style="position:fixed;top:0;left:0;width:100vw;height:38px;background:#222;color:#fff;z-index:20;display:flex;align-items:center;justify-content:center;font-size:18px;">
+        <span id="ammo-display" style="margin:0 18px;">Ammo: 100</span>
+        <span id="food-display" style="margin:0 18px;">Food: 100</span>
+        <span id="medical-display" style="margin:0 18px;">Medical: 50</span>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
